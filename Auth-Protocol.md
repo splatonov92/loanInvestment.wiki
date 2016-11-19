@@ -24,7 +24,7 @@ Response BAD_REQUEST
 }
 ```
 ## Auth
-Request ``` url http://localhost:8080/auth/```
+Request ```http://localhost:8080/auth```
 ```json
 {
 	"login" : "pavel",
@@ -34,20 +34,14 @@ Request ``` url http://localhost:8080/auth/```
 Response OK
 ```json
 {
-  "uuid": "99e69e1e-e5c8-4054-9a8b-64ba3055ab03",
   "status": "OK",
-  "data": {
-    "id": "582f9a29398c9d457832fd61",
-    "login": null,
-    "bguid": null,
-    "esignature": null
-  }
+  "uuid": "78929526-c0d7-4605-81b8-1e0ea1aaccf6",
+  "data": "{clientId}"
 }
 ```
 Response BAD_REQUEST
 ```json
 {
-  "uuid": null,
   "status": "BAD_REQUEST"
 }
 ```
