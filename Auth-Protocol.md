@@ -38,16 +38,20 @@ Request ``` url http://localhost:8080/auth/```
 Response OK
 ```json
 {
-  "uuid": "{uuid}",
-  "data": null,
-  "status": "OK"
+  "uuid": "99e69e1e-e5c8-4054-9a8b-64ba3055ab03",
+  "status": "OK",
+  "data": {
+    "id": "582f9a29398c9d457832fd61",
+    "login": null,
+    "bguid": null,
+    "esignature": null
+  }
 }
 ```
 Response BAD_REQUEST
 ```json
 {
   "uuid": null,
-  "data": null,
   "status": "BAD_REQUEST"
 }
 ```
