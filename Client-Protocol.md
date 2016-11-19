@@ -1,7 +1,6 @@
 # Get Client Info
 ### Request
-```http://localhost:8080/clients```
-
+```http://localhost:8080/clients ```
 ```json
 {
 	"uuid" : "c4eaab0b-4012-4e18-b5fa-fb122e03b35a",
@@ -36,4 +35,29 @@
     "esignature": "hgcfgvhbkjhgjhkjvhb"
   }
 }
+```
+
+# AcceptInvestment
+``` http://localhost:8080/clients/investment?clientId=582f9a29398c9d457832fd61 ```
+### Request 
+``` json
+{
+	"uuid" : "15a963a8-6cd8-45f9-abf5-e3d8b5a4a266",
+	"data" : "{investmentId}"
+}
+### Response
+```json
+{
+  "status": "OK",
+  "uuid": "15a963a8-6cd8-45f9-abf5-e3d8b5a4a266",
+  "data": {
+    "id": "582ff9e8398c9d4874a220a7",
+    "investor": "582f9a29398c9d457832fd61",
+    "borrower": "582ff76a398c9d487416f647",
+    "risk": 0,
+    "acceptInvestor": true,
+    "acceptBorrower": false
+  }
+}
+```
 ```
