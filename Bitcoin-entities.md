@@ -8,7 +8,7 @@ Generate api_code:
 
 Create wallet:
 
-`request: /bitcoin_supporter/api/create_wallet?password=BuKqbyoSUulzyaSbLb7o&api_code=7b22568e-a027-665d-b364-22fa0b1ba78b`
+request: /bitcoin_supporter/api/create_wallet?password=BuKqbyoSUulzyaSbLb7o&api_code=7b22568e-a027-665d-b364-22fa0b1ba78b`
 
 response: 
 
