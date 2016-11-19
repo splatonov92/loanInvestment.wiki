@@ -1,6 +1,7 @@
 # Get Client Info
 ### Request
 ```http://localhost:8080/clients```
+
 ```json
 {
 	"uuid" : "c4eaab0b-4012-4e18-b5fa-fb122e03b35a",
