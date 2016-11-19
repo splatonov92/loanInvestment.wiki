@@ -75,3 +75,10 @@
 	}
 }
 ```
+
+### Response
+```json
+{
+  "status": "OK"
+}
+```
