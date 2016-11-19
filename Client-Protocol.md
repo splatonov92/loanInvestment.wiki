@@ -62,3 +62,16 @@
   }
 }
 ```
+
+# CreateInvestment
+``` http://localhost:8080/investments ```
+### Request
+```json
+{
+	"data":{
+		"investor" : "582f9a29398c9d457832fd61",
+		"borrower" : "582ff76a398c9d487416f647",
+		"sum" : 99778.12
+	}
+}
+```
