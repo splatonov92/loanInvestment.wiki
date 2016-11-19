@@ -51,5 +51,30 @@
 ```GET http://localhost:8080/propositions?uuid=ff39e3d7-c08e-4453-8f99-0632e4bfde08```
 ### Response
 ```json
-
+{
+  "uuid": "5a0a34a1-1f2f-4e9d-a2ec-5b8b10d1678d",
+  "status": "OK",
+  "data": {
+    "582fe78c398c9d2e89c7dbfc": {
+      "first": "582f9a29398c9d457832fd61",
+      "second": {
+        "id": "582fe78c398c9d2e89c7dbfc",
+        "title": "Test1",
+        "disc": "olololololo",
+        "sum": 1.12,
+        "closed": false
+      }
+    },
+    "582fc459398c9d0608e39700": {
+      "first": "582f9a29398c9d457832fd61",
+      "second": {
+        "id": "582fc459398c9d0608e39700",
+        "title": "Test",
+        "disc": null,
+        "sum": 1.12,
+        "closed": false
+      }
+    }
+  }
+}
 ```
